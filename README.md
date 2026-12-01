@@ -48,6 +48,10 @@ toolsets, which the agent opens on demand with `search_tools` and runs through
 - Agentic workflows can only be scheduled on whole hours.
 - New or renamed items can take a few minutes to appear in search.
 
+## License
+
+Use of the Smartsheet service, including the Smartsheet MCP server, is governed by your agreement with Smartsheet. Smartsheet and the Smartsheet logo are trademarks of Smartsheet Inc., and this license does not grant any right to use either.
+
 ## Support
 
 - Documentation: https://developers.smartsheet.com/ai-mcp/smartsheet/mcp-server
