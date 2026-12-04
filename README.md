@@ -6,11 +6,9 @@ attachments, reports, dashboards, and automations around them.
 
 ## What's included
 
-| Skill | Use it to |
-| :--- | :--- |
-| `smartsheet-intelligence` | Core orchestration: tool usage rules, intent routing, workflow chains, and safety rules for reads and writes. Includes references for building charts and authoring sheet automations. |
-| `smartsheet-toolsets` | Discover and run toolset tools through `search_tools` and the `execute_<toolset>_read`/`_write` executors. |
-| `smartsheet-stakeholder-reporting` | Draft status reports, executive summaries, and team updates. |
+| Skill        | Use it to                                                                                                     |
+|:-------------|:--------------------------------------------------------------------------------------------------------------|
+| `smartsheet` | Core orchestration: tool usage rules, intent routing, workflow chains, and safety rules for reads and writes. |
 
 MCP servers (Streamable HTTP, OAuth 2.0). Connect to the one for your Smartsheet region:
 
